@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: codexverse-config
+  namespace: codexverse
+data:
+  AUTH_SERVICE_URL: "http://auth-service:5001"
+  USER_SERVICE_URL: "http://user-service:5002"
+  CIPHER_SERVICE_URL: "http://cipher-service:5003"
+  NARRATIVE_SERVICE_URL: "http://narrative-service:5004"
+  REDIS_HOST: "redis-service"
+  REDIS_PORT: "6379"
